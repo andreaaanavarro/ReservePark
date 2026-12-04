@@ -8,12 +8,11 @@ namespace MisClasesReserva
     {
         public int Id { get; set; }
         public string Name { get; set; }
-        public string TipoReserva { get; set; }
-        public double Hectareas { get; set; }
-        public int NivelProteccion { get; set; }
-        public int CapacidadMaxima { get; set; }
+        public double Hectares { get; set; }
+        public int ProtectionLevel { get; set; }
+        public int MaxCapacity { get; set; }
+        public List<Visitor> EnrolledVisitors { get; set; } = new();
         public List<Species> SpeciesList { get; set; } = new();
-
 
 
     }
