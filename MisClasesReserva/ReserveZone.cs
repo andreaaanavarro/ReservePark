@@ -4,7 +4,7 @@ using System.Text;
 
 namespace MisClasesReserva
 {
-    internal class ZonaDeReserva
+    internal class ReserveZone
     {
         public int Id { get; set; }
         public string Nombre { get; set; } = "";
