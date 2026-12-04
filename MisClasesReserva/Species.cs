@@ -12,12 +12,5 @@ public class Species
     public string ConservationStatus { get; set; } = "";
     public int Population { get; set; }
 
-    public string ShowDetails()
-    {
-
-        return $" Detalles de la especie: \nNombre Común: {CommonName}\nNombre científico: {ScientificName}\nReino Biológico: {ConservationStatus}\nNombre científico: {Population}";
-
-    }
-
 }
 

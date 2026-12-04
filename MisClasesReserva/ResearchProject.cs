@@ -17,10 +17,4 @@ internal class ResearchProject
     public List<Species> Species { get; set; }
     public List<Observation> Observations { get; set; }
 
-    public List<Observation> AddObservation
-    {
-        //
-
-    }
-
 }
