@@ -2,5 +2,6 @@
   <Folder Name="/Solution Items/">
     <File Path="README.md" />
   </Folder>
+  <Project Path="AppReserve/AppReserve.csproj" Id="907f8bfd-649e-454e-aa61-fc1385447dce" />
   <Project Path="MisClasesReserva/MisClasesReserva.csproj" />
 </Solution>

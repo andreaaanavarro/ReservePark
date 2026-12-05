@@ -9,4 +9,8 @@ public class Guide:Person
 {
     public string Speciality { get; set; }
 
+
+
 }
+
+

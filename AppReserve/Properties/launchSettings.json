@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AppReserve": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
