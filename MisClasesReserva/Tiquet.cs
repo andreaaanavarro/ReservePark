@@ -9,13 +9,18 @@ namespace MisClasesReserva
 }
 public class Tiquet
 {
-    public int Id { get; set; } = 11;
+    public int Id { get; set; } = Random.Shared.Next();
     public DateTime PurchaseDate { get; set; } = DateTime.Today;
     public string TypeTiquet { get; private set; }
     public List<TiquetDetails> TiquetDetails { get; set; }
     public double Price { get; set; }
+    public Visitor Visitor { get; set; }
 
-
+    public Tiquet(Visitor visitor)
+    {
+        // Tiquet Service has to search the visitor in DB
+        DetermineTypeTiquet(visitor);
+    }
 
     public double CalculateTiquetPrice(string TypeTiquet)
     {

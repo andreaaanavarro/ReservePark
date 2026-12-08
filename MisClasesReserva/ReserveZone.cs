@@ -6,7 +6,7 @@ namespace MisClasesReserva
 {
     internal class ReserveZone
     {
-        public int Id { get; set; }
+        public int Id { get; set; } = Random.Shared.Next();
         public string Name { get; set; }
         public double Hectares { get; set; }
         public int ProtectionLevel { get; set; }

@@ -9,7 +9,7 @@ namespace MisClasesReserva
 }
 internal class ResearchProject
 {
-    public int Id { get; set; }
+    public int Id { get; set; } = Random.Shared.Next();
     public string Name { get; set; }
     public DateTime StartDate { get; set; } 
     public DateTime FinishDate { get; set; } 
